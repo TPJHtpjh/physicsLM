@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+
+# 模型文件（太大，不提交）
+*.gguf
+*.safetensors
+*.bin
+checkpoints/
+models/
+
+# 数据集（原始数据可能涉及版权）
+data/raw/
+!data/raw/.gitkeep
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 环境
+.env
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
