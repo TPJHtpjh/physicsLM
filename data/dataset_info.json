@@ -1,0 +1,11 @@
+{
+  "physics_qa": {
+    "file_name": "physics_qa.jsonl",
+    "formatting": "alpaca",
+    "columns": {
+      "prompt": "instruction",
+      "query": "input",
+      "response": "output"
+    }
+  }
+}
